@@ -1,7 +1,7 @@
 {
   "name": "brone-launcher",
   "productName": "Brone Launcher",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Броне-лаунчер: лаунчер для Horizon (Minecraft Java Edition на Rust)",
   "main": "out/main/index.js",
   "type": "module",

@@ -144,7 +144,7 @@ test('skins: presets in order (Herobrine first and default), custom PNG, model c
   const list = listSkins(L);
   const presets = list.filter((s) => s.builtin);
   assert.equal(presets[0].id, 'preset:herobrine');
-  assert.equal(presets.length, 7);
+  assert.equal(presets.length, 8);
   for (const p of presets) {
     const size = pngSize(fs.readFileSync(p.file));
     assert.ok(size && size.w === 64 && (size.h === 64 || size.h === 32), `${p.id} is a skin`);

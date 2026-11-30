@@ -30,6 +30,12 @@
     "model": "classic"
   },
   {
+    "id": "chaplin",
+    "name": "Чарли Чаплин",
+    "file": "06-chaplin.png",
+    "model": "classic"
+  },
+  {
     "id": "yellow",
     "name": "Желтяш",
     "file": "07-yellow.png",
