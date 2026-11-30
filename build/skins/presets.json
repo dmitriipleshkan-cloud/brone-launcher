@@ -1,0 +1,32 @@
+[
+  {
+    "id": "herobrine",
+    "name": "Херобрин",
+    "file": "99-herobrine.png",
+    "model": "classic"
+  },
+  {
+    "id": "sheikh",
+    "name": "Шейх",
+    "file": "01-skin1.png",
+    "model": "classic"
+  },
+  {
+    "id": "femboy",
+    "name": "Фембой",
+    "file": "02-skin3.png",
+    "model": "slim"
+  },
+  {
+    "id": "trollface",
+    "name": "Троллфейс",
+    "file": "03-skin4.png",
+    "model": "classic"
+  },
+  {
+    "id": "el_primo",
+    "name": "Эль Примо",
+    "file": "04-skin5.png",
+    "model": "classic"
+  }
+]

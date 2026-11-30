@@ -1,0 +1,91 @@
+{
+  "name": "brone-launcher",
+  "productName": "Brone Launcher",
+  "version": "0.1.0",
+  "description": "Броне-лаунчер: лаунчер для Horizon (Minecraft Java Edition на Rust)",
+  "main": "out/main/index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test test/",
+    "dist": "electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "@fontsource/onest": "^5.3.1",
+    "@fontsource/unbounded": "^5.3.0",
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "skinview3d": "^3.4.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  },
+  "build": {
+    "appId": "com.brone.launcher",
+    "productName": "Brone Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png",
+      "artifactName": "Brone-Launcher-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "shortcutName": "Броне-лаунчер",
+      "uninstallDisplayName": "Броне-лаунчер",
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "artifactName": "Brone-Launcher-Setup-${version}.${ext}",
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "dmitriipleshkan-cloud",
+        "repo": "brone-launcher"
+      }
+    ],
+    "extraResources": [
+      {
+        "from": "build/skins",
+        "to": "skins"
+      },
+      {
+        "from": "build/catalog.json",
+        "to": "catalog.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dmitriipleshkan-cloud/brone-launcher.git"
+  },
+  "author": "dmitriipleshkan-cloud",
+  "license": "UNLICENSED"
+}

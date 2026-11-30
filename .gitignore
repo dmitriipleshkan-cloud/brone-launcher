@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+release/
+.e2e-root/
+.e2e-out/
+.e2e-fresh/
+.shots/
+.impeccable/
+dev-channel/
+installer/
