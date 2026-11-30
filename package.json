@@ -49,7 +49,10 @@
       "package.json"
     ],
     "win": {
-      "target": "nsis",
+      "target": [
+        "nsis",
+        "nsis-web"
+      ],
       "icon": "build/icon.png",
       "artifactName": "Brone-Launcher-Setup-${version}.${ext}"
     },
@@ -80,7 +83,17 @@
         "from": "build/catalog.json",
         "to": "catalog.json"
       }
-    ]
+    ],
+    "nsisWeb": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "Броне-лаунчер",
+      "uninstallDisplayName": "Броне-лаунчер",
+      "artifactName": "Brone-Launcher-Web-Setup-${version}.${ext}"
+    }
   },
   "repository": {
     "type": "git",

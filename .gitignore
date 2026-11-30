@@ -9,3 +9,4 @@ release/
 .impeccable/
 dev-channel/
 installer/
+.e2e-friend/
