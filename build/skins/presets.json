@@ -28,5 +28,17 @@
     "name": "Эль Примо",
     "file": "04-skin5.png",
     "model": "classic"
+  },
+  {
+    "id": "yellow",
+    "name": "Желтяш",
+    "file": "07-yellow.png",
+    "model": "slim"
+  },
+  {
+    "id": "white_knight",
+    "name": "Белый рыцарь",
+    "file": "08-white-knight.png",
+    "model": "slim"
   }
 ]
